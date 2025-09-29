@@ -1,0 +1,294 @@
+# ==============================================================================
+# AI Data Pipeline Project .gitignore
+# ==============================================================================
+
+# ==== Security & Secrets ====
+# Environment variables and configuration files
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+config/secrets.yaml
+config/production.yaml
+config/staging.yaml
+
+# Database credentials
+**/db_config.yaml
+**/database.yaml
+**/connection.yaml
+
+# AWS credentials and config
+.aws/
+aws-credentials.json
+aws-config.json
+**/aws_config.yaml
+**/s3_config.yaml
+
+# API keys and tokens
+api_keys.json
+tokens.json
+secrets.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# SSH keys
+id_rsa
+id_rsa.pub
+*.ssh
+
+# ==== Python ====
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pyvenv.cfg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ==== Data Files ====
+# Raw data files (large files)
+bronze/data/raw/*.csv
+bronze/data/raw/*.parquet
+bronze/data/raw/*.json
+bronze/data/raw/*.xlsx
+bronze/data/raw/*.xls
+
+# Processed data files
+silver/data/processed/*.csv
+silver/data/processed/*.parquet
+silver/data/processed/*.json
+
+# Model files and outputs
+gold/data/models/*.pkl
+gold/data/models/*.joblib
+gold/data/models/*.h5
+gold/data/outputs/*.json
+gold/data/outputs/*.csv
+
+# Large data files (>100MB)
+*.csv
+*.parquet
+*.json
+*.xlsx
+*.xls
+
+# But keep example/sample data
+!**/sample_*
+!**/example_*
+!**/demo_*
+
+# ==== Logs ====
+# Log files
+*.log
+logs/
+bronze/logs/*.log
+silver/logs/*.log
+gold/logs/*.log
+tests/logs/*.log
+
+# But keep .gitkeep files
+!**/.gitkeep
+
+# ==== Temporary Files ====
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.#*
+
+# ==== IDE & Editor ====
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ==== Cloud & Deployment ====
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Kubernetes
+*.kubeconfig
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# ==== Database ====
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Database dumps
+*.sql
+*.dump
+
+# ==== Notebooks ====
+# Jupyter notebook outputs
+*.ipynb
+!**/example_*.ipynb
+!**/demo_*.ipynb
+
+# ==== Metadata & Cache ====
+# Metadata files with sensitive info
+bronze/data/metadata/extraction_metadata_*.json
+silver/data/metadata/transformation_metadata_*.json
+gold/data/metadata/inference_metadata_*.json
+
+# Keep example metadata
+!**/example_metadata.json
+!**/sample_metadata.json
+
+# Cache directories
+.cache/
+__pycache__/
+.pytest_cache/
+
+# ==== Package Managers ====
+# pip
+pip-wheel-metadata/
+
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# ==== AI/ML Specific ====
+# Model checkpoints
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+
+# TensorBoard logs
+runs/
+tensorboard_logs/
+
+# Weights & Biases
+wandb/
+
+# MLflow
+mlruns/
+.mlflow/
+
+# ==== AWS/S3 ====
+# S3 sync temporary files
+.s3-sync-*
+
+# ==== Testing ====
+# Test artifacts
+test-results/
+test-reports/
+.coverage
+htmlcov/
+
+# ==== Custom Exclusions ====
+# Add your custom exclusions here
+# Example:
+# my_secret_file.txt
+# private_data/

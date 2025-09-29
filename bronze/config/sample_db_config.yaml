@@ -1,0 +1,16 @@
+# Sample Database Configuration
+# This is just an example - DO NOT use real credentials here!
+
+postgres:
+  host: localhost
+  port: 5432
+  database: sample_db
+  user: sample_user
+  password: sample_password
+  
+queries:
+  profiles_kid: "SELECT * FROM profiles WHERE profile_type='kid';"
+  wallets: "SELECT * FROM wallets;"
+  wallet_transactions: "SELECT * FROM wallet_transactions;"
+  profile_transactions: "SELECT * FROM profile_transactions;"
+  missions: "SELECT * FROM missions;"
